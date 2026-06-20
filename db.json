@@ -2122,8 +2122,131 @@
       "status": "Active"
     }
   ],
-  "tickets": [],
-  "notificationLogs": [],
+  "tickets": [
+    {
+      "id": "mnt_tk_001",
+      "ticketNo": "MNT-2026-0001",
+      "branchId": "b18",
+      "assetId": "ast_cocopk6201_bt",
+      "category": "อุปกรณ์ IT",
+      "reporterName": "อดิเรก วงศ์ประเสริฐ (พนักงานบ่อทอง)",
+      "issueDetail": "เครื่องคอมพิวเตอร์หลักมีอาการเปิดไม่ติด มีเสียงติ๊ดดัง 3 ครั้ง สลับพัดลมหมุนแรงขึ้น คาดว่าแรมขัดข้องหรือเพาเวอร์ซัพพลายเสื่อมสภาพ ทางสาขาใช้อะไหล่สำรองทดแทนไม่ได้ ด่วนในการพิมพ์ใบเสร็จและใบจัดส่งให้ลูกค้า",
+      "urgency": "High",
+      "status": "In Progress",
+      "assignedTo": "สลักจิต ช่างบริการสากล",
+      "createdAt": "2026-06-19T08:30:00.000Z",
+      "updatedAt": "2026-06-19T10:15:00.000Z",
+      "deviceLocationStatus": "In BKK Center",
+      "repairKeeper": "ช่างสลักจิต (ศูนย์กรุงเทพฯ)",
+      "trackingNo": "Kerry: BT18-00293",
+      "buildingName": "อาคารจัดส่ง ชั้น 1 สำนักงานบ่อทอง",
+      "logisticsHistory": [
+        {
+          "id": "log_init_001",
+          "timestamp": "2026-06-19T08:30:00.000Z",
+          "statusText": "เปิดใบงานใหม่และรอส่งตัวเครื่อง",
+          "note": "สาขาส่งตัวเครื่องจากบ่อทองเข้ามาที่ศูนย์ซ่อม บรรจุในกล่องขนส่งลงทะเบียนผ่านเคอร์รี่ รหัสพัสดุขามา: BT18-00293",
+          "locationStatus": "Shipping to BKK"
+        },
+        {
+          "id": "log_rec_001",
+          "timestamp": "2026-06-19T10:15:00.000Z",
+          "statusText": "ได้รับเครื่อง ณ เบสกรุงเทพฯ เรียบร้อย",
+          "note": "ช่างสลักจิตลงประวัติตรวจรับกล่องสภาพสมบูรณ์ อยู่ระหว่างเตรียมเปลี่ยนบอร์ดแรมสำรองสแปร์พาร์ตหลัก",
+          "locationStatus": "In BKK Center"
+        }
+      ]
+    },
+    {
+      "id": "mnt_tk_002",
+      "ticketNo": "MNT-2026-0002",
+      "branchId": "b18",
+      "assetId": "ast_oecrnk6202_bt",
+      "category": "อุปกรณ์ IT",
+      "reporterName": "อดิเรก วงศ์ประเสริฐ (พนักงานบ่อทอง)",
+      "issueDetail": "กล้องวงจรปิดติดๆ ดับๆ ตัวกล้องไม่ตอบสนองต่อการสแกนแพนภาพ และภาพขึ้นแถบสีม่วงแนวขวาง รบกวนส่งช่างมาสลับเปลี่ยนตัวสแปร์พาร์ตสำรองหรือเปลี่ยนตัวกล้องตัวใหม่ด้วยครับ",
+      "urgency": "Critical",
+      "status": "Pending",
+      "createdAt": "2026-06-20T01:10:00.000Z",
+      "updatedAt": "2026-06-20T01:10:00.000Z",
+      "deviceLocationStatus": "At Branch",
+      "repairKeeper": "พนักงานบ่อทอง",
+      "buildingName": "บริเวณพื้นที่คลังเก็บสินค้ายูนิไลฟ์",
+      "logisticsHistory": [
+        {
+          "id": "log_init_002",
+          "timestamp": "2026-06-20T01:10:00.000Z",
+          "statusText": "เปิดใบงานใหม่ในระบบสำเร็จ",
+          "note": "ลงทะเบียนระบบแจ้งซ่อมบำรุงเรียบร้อย พร้อมประสานงานที่ศูนย์หรือหน้างาน",
+          "locationStatus": "At Branch"
+        }
+      ]
+    },
+    {
+      "id": "mnt_tk_003",
+      "ticketNo": "MNT-2026-0003",
+      "branchId": "b3",
+      "assetId": "ast_oetere6501",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "reporterName": "วีรศักดิ์ แสนสุข (พนักงานกาฬสินธุ์)",
+      "issueDetail": "IP Phone โทรออกไม่ได้ หน้าจอขึ้น No Service เช็คสัญญาณเน็ตจากสวิตช์แล้วไฟติดปกติ ลองเอาสายอื่นสลับแล้วหน้าจอยังค้างเหมือนเดิม รบกวนช่างเทคนิคจากกรุงเทพฯ ตรวจสอบตัวพอร์ทัลเชื่อมต่อระบบ Cloud PBX ให้หน่อยครับ",
+      "urgency": "Medium",
+      "status": "Resolved",
+      "assignedTo": "พลาธิป ช่างเน็ตเวิร์ก",
+      "technicianNotes": "ตรวจสอบตาราง SIP Trunk Profile บนคลาวด์แล้ว พบว่า IP Address ของสาขาชนกัน จึงทำการย้ายพอร์ตและสั่ง Remote Provisioning ใหม่ ปัจจุบันโทรศัพท์ IP Phone ของสาขากาฬสินธุ์สามารถโทรออกและรับสายได้เป็นปกติแล้ว",
+      "createdAt": "2026-06-18T04:20:00.000Z",
+      "updatedAt": "2026-06-18T06:45:00.000Z",
+      "deviceLocationStatus": "Returned",
+      "repairKeeper": "วีรศักดิ์ แสนสุข (กาฬสินธุ์)",
+      "buildingName": "โต๊ะทำงานประชาสัมพันธ์ ชั้น 1",
+      "spareParts": [
+        {
+          "id": "p_001",
+          "name": "สายแลนสำรอง CAT6 3m",
+          "quantity": 1,
+          "unitPrice": 120
+        }
+      ],
+      "logisticsHistory": [
+        {
+          "id": "log_init_003",
+          "timestamp": "2026-06-18T04:20:00.000Z",
+          "statusText": "เปิดใบงานผ่านระบบ Cloud Support",
+          "note": "ประสานงานระบบโทรศัพท์ IP Phone บนเครือข่าย",
+          "locationStatus": "At Branch"
+        },
+        {
+          "id": "log_res_003",
+          "timestamp": "2026-06-18T06:45:00.000Z",
+          "statusText": "ดำเนินการเชื่อมต่อใหม่เรียบร้อย",
+          "note": "ผู้ปฏิบัติงานปิดระบบและให้ลูกค้าทดสอบเรียบร้อย",
+          "locationStatus": "Returned"
+        }
+      ]
+    }
+  ],
+  "notificationLogs": [
+    {
+      "id": "nt_line_001",
+      "ticketId": "mnt_tk_001",
+      "ticketNo": "MNT-2026-0001",
+      "type": "LINE",
+      "recipient": "LINE Group Maintenance Service",
+      "message": "🔔 แจ้งซ่อมใหม่! เลขที่: MNT-2026-0001\n📍 สาขา: สาขาบ่อทอง\n💻 หัวข้อ: อุปกรณ์ IT\n🚨 ความด่วน: High\n📄 อาคาร: อาคารจัดส่ง ชั้น 1\n👤 ผู้รายงาน: อดิเรก วงศ์ประเสริฐ",
+      "status": "Sent",
+      "timestamp": "2026-06-19T08:30:00.000Z"
+    },
+    {
+      "id": "nt_line_002",
+      "ticketId": "mnt_tk_002",
+      "ticketNo": "MNT-2026-0002",
+      "type": "LINE",
+      "recipient": "LINE Group Maintenance Service",
+      "message": "🔔 แจ้งซ่อมใหม่! เลขที่: MNT-2026-0002\n📍 สาขา: สาขาบ่อทอง\n💻 หัวข้อ: อุปกรณ์ IT\n🚨 ความด่วน: Critical\n📄 อาคาร: บริเวณพื้นที่คลังเก็บสินค้ายูนิไลฟ์\n👤 ผู้รายงาน: อดิเรก วงศ์ประเสริฐ",
+      "status": "Sent",
+      "timestamp": "2026-06-20T01:10:00.000Z"
+    }
+  ],
   "notificationConfig": {
     "emailEnabled": false,
     "emailRecipient": "creator.unilife@gmail.com",
