@@ -1,0 +1,2134 @@
+{
+  "branches": [
+    {
+      "id": "b1",
+      "code": "BR01",
+      "name": "สำนักงานใหญ่ (Headquarters)",
+      "username": "br01",
+      "password": "123456"
+    },
+    {
+      "id": "b2",
+      "code": "BR02",
+      "name": "สาขากาญจนบุรี (Kanchanaburi)",
+      "username": "br02",
+      "password": "123456"
+    },
+    {
+      "id": "b3",
+      "code": "BR03",
+      "name": "สาขากาฬสินธุ์ (Kalasin)",
+      "username": "br03",
+      "password": "123456"
+    },
+    {
+      "id": "b4",
+      "code": "BR04",
+      "name": "สาขากำแพงเพชร (Kamphaeng Phet)",
+      "username": "br04",
+      "password": "123456"
+    },
+    {
+      "id": "b5",
+      "code": "BR05",
+      "name": "สาขาชุมแพ (Chumphae)",
+      "username": "br05",
+      "password": "123456"
+    },
+    {
+      "id": "b6",
+      "code": "BR06",
+      "name": "สาขาอุทัยธานี (Uthai Thani)",
+      "username": "br06",
+      "password": "123456"
+    },
+    {
+      "id": "b7",
+      "code": "BR07",
+      "name": "สาขาชัยนาท (Chainat)",
+      "username": "br07",
+      "password": "123456"
+    },
+    {
+      "id": "b8",
+      "code": "BR08",
+      "name": "สาขาพิจิตร (Phichit)",
+      "username": "br08",
+      "password": "123456"
+    },
+    {
+      "id": "b9",
+      "code": "BR09",
+      "name": "สาขาอ่างทอง (Ang Thong)",
+      "username": "br09",
+      "password": "123456"
+    },
+    {
+      "id": "b10",
+      "code": "BR10",
+      "name": "สาขาจันทบุรี (Chanthaburi)",
+      "username": "br10",
+      "password": "123456"
+    },
+    {
+      "id": "b11",
+      "code": "BR11",
+      "name": "สาขาสุพรรณบุรี (Suphan Buri)",
+      "username": "br11",
+      "password": "123456"
+    },
+    {
+      "id": "b12",
+      "code": "BR12",
+      "name": "สาขาอุบลราชธานี (Ubon Ratchathani)",
+      "username": "br12",
+      "password": "123456"
+    },
+    {
+      "id": "b13",
+      "code": "BR13",
+      "name": "สาขาศรีสะเกษ (Si Sa Ket)",
+      "username": "br13",
+      "password": "123456"
+    },
+    {
+      "id": "b14",
+      "code": "BR14",
+      "name": "สาขานครราชสีมา (Nakhon Ratchasima)",
+      "username": "br14",
+      "password": "123456"
+    },
+    {
+      "id": "b15",
+      "code": "BR15",
+      "name": "สาขาอุดรธานี (Udon Thani)",
+      "username": "br15",
+      "password": "123456"
+    },
+    {
+      "id": "b16",
+      "code": "BR16",
+      "name": "สาขาพิษณุโลก (Phitsanulok)",
+      "username": "br16",
+      "password": "123456"
+    },
+    {
+      "id": "b17",
+      "code": "BR17",
+      "name": "สาขาเพชรบุรี (Phetchaburi)",
+      "username": "br17",
+      "password": "123456"
+    },
+    {
+      "id": "b18",
+      "code": "BR18",
+      "name": "สาขาบ่อทอง (Bo Thong)",
+      "username": "br18",
+      "password": "123456"
+    }
+  ],
+  "assets": [
+    {
+      "id": "ast_coconw5601",
+      "code": "COCONW5601",
+      "name": "Computer \"Lenovo\"",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comoks6801",
+      "code": "COMOKS6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptks6701",
+      "code": "COPTKS6701",
+      "name": "BROTHER PRINTER DCP-1610W",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_copur6201",
+      "code": "COPUR6201",
+      "name": "UPS \"APC\" BACK 650 VA",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebscl5901",
+      "code": "OEBSCL5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrks6501",
+      "code": "OECRKS6501",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrks6801",
+      "code": "OECRKS6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrre6201",
+      "code": "OECRRE6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetere6501",
+      "code": "OETERE6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b3",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvre5501",
+      "code": "OETVRE5501",
+      "name": "ทีวีLG\"LCD\"รุ่น32LK330+ขาแขวน",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexks6701",
+      "code": "OTEXKS6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexre5912",
+      "code": "OTEXRE5912",
+      "name": "โทรศัพท์ Panasonic รุ่น KX-T2371",
+      "branchId": "b3",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexre6201",
+      "code": "OTEXRE6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b3",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_crm001",
+      "code": "CRM-SYS-001",
+      "name": "ระบบบันทึกภาพรวมลูกค้าสัมพันธ์ CRM System V3",
+      "branchId": "b1",
+      "category": "ระบบ CRM / โปรแกรมขาย",
+      "status": "Active"
+    },
+    {
+      "id": "ast_net002",
+      "code": "NET-RTR-002",
+      "name": "Wireless Router AP TP-LINK",
+      "branchId": "b3",
+      "category": "อินเตอร์เน็ต",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocokn6201",
+      "code": "COCOKN6201",
+      "name": "PC \"DELL\" Optiplex 3020 SF",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active",
+      "imageUrl": "data:image/jpeg;base64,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JEn92ZZTQFWOwuCNUG9l2syvdvCeeqWHvDJHwtuS1mZi3mprXhQAVNDeac44uFa8zh51+RM0Dvz+t2V6eGEkIO35RAjHoE0wpo8HvHpgw4JLYN7JnLQVDayLoj9nb+VN1PZYlyKQM3gyNtoyp2MkFwZW4xgVdOzk5KPImAHAG6YLZXw0DC5ty4j2TcMtwd/TPTLo1ALRfAbQRDSl+TYq2ZS5AkOenvmF3lLzGy0ZTtOTsBNQa9KotUXkeiLUXWPoD+iLNBeTLl9Dw5LjUBjD6sR4wYs0Ff8AxLLZOc9KLihTVlGelxWZsnO6FUeRNXF2Em+ccEwbpRhh2xGhL3VwzgjKzQrLaMH58PY6EhFLN9Qly/YixYrTvxHukkle2POG/aeIMyoi1T3wVVAYuUisrM75zW+xBIB6EE4gDxJfYfxAdTf508h7SjsSjt/46//aAAwDAQACAAMAAAAQ88888888888888888888888888888888888888888888888888888888888888888888088888888888888888888888888YIUoQEA8oIIU88888888888888888ww8AYEUEkE108888888888888888os8gIUUAEAw5088888888888888888c8sI4IYMsw/wBPPPPPPPPPPPPPPPPPFIGDBPHMyLK/PPPPPPPPPPPPPPPPPPLKJDCOA5DG3PPPPPPPPPPPPPPPPPHDEHDGDGmPD1PPPPPPPPPPPPPPPPPHDODEIGGVAO3PPPPPPPPPPPPPPPPLNKPMPFDMoMJVPPPPPPPPPPPPPPPPOHFJFMIDOmJFFPPPPPPPPPPPPPPPPPHPNHCGAG8IGfPNPPPPPPPPPPPPPPPOLOIGPIG6puOPPPPPPPPPPPPPPPPPHHLICBFI6MEvMNPPPPPPPPPPPPPPPNPPPAPEEuCAoKFPOPPPPPPPPPPPPPHPPPPBAMtNFBCCPPPPPPPPPPPPPHPHPLLPLCNIFDDDDDLPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPP/8QAGREBAQADAQAAAAAAAAAAAAAAAUAQUHAR/9oACAEDAQE/EODNra1GWoy2trUboybc3XnAv//EABsRAQEAAgMBAAAAAAAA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"
+    },
+    {
+      "id": "ast_cocokn6202",
+      "code": "COCOKN6202",
+      "name": "Monitor \"DELL\" 20 นิ้ว",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comokn6801",
+      "code": "COMOKN6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptkn6101",
+      "code": "COPTKN6101",
+      "name": "Printer Brother DCP-1510",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupkn6801",
+      "code": "COUPKN6801",
+      "name": "เครื่องสำรองไฟ \"APC\" 500AV Black",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkn6201",
+      "code": "OECRKN6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkn6202",
+      "code": "OECRKN6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkn6801",
+      "code": "OECRKN6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetekn6501",
+      "code": "OETEKN6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b2",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvcl5601",
+      "code": "OETVCL5601",
+      "name": "ทีวีSONY 32นิ้ว",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexkn5909",
+      "code": "OTEXKN5909",
+      "name": "โทรศัพท์ Panasonic KX-TSC11MX",
+      "branchId": "b2",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexkn6201",
+      "code": "OTEXKN6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexkn6701",
+      "code": "OTEXKN6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b2",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocokp6801",
+      "code": "COCOKP6801",
+      "name": "Computer PC Dell Optiplex 3060",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocosp6201",
+      "code": "COCOSP6201",
+      "name": "PC \"DELL\" Optiplex 3020 SF",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comokp6801",
+      "code": "COMOKP6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptkp6101",
+      "code": "COPTKP6101",
+      "name": "BROTHER PRINTER DCP-1510",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptkp6901",
+      "code": "COPTKP6901",
+      "name": "BROTHER PRINTER DCP-1510",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupkp6801",
+      "code": "COUPKP6801",
+      "name": "เครื่องสำรองไฟ Easy \"APC\" 500AV",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupsl6001",
+      "code": "COUPSL6001",
+      "name": "UPS 800 VA SYNDOME S5",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebsbn5901",
+      "code": "OEBSBN5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecomt5410",
+      "code": "OECOMT5410",
+      "name": "จอMonitor \"Samsung\"18.5 LED",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcm6201",
+      "code": "OECRCM6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkl6201",
+      "code": "OECRKL6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkl6202",
+      "code": "OECRKL6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkp6201",
+      "code": "OECRKP6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetekp6501",
+      "code": "OETEKP6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b4",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvkp5601",
+      "code": "OETVKP5601",
+      "name": "ทีวีLCD Panasonic+ขาแขวน",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexkp6201",
+      "code": "OTEXKP6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexkp6701",
+      "code": "OTEXKP6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexsp6401",
+      "code": "OTEXSP6401",
+      "name": "SAMSUNG Galaxy A02s",
+      "branchId": "b4",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coconw6201_chan",
+      "code": "COCONW6201",
+      "name": "PC \"DELL\" Optiplex 3020 SF",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comocb6801_chan",
+      "code": "COMOCB6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptcb6601_chan",
+      "code": "COPTCB6601",
+      "name": "Printer Brother DCP-1510",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_couocb6801_chan",
+      "code": "COUOCB6801",
+      "name": "เครื่องสำรองไฟ Easy \"APC\" 500VA",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebsny5901_chan",
+      "code": "OEBSNY5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcb6801_chan",
+      "code": "OECRCB6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrnw6201_chan",
+      "code": "OECRNW6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrsg6201_chan",
+      "code": "OECRSG6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oeteho6501_chan",
+      "code": "OETEHO6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b10",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvsb5501_chan",
+      "code": "OETVSB5501",
+      "name": "LCD TV LG รุ่น32+ขาแขวน",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexcb6401_chan",
+      "code": "OTEXCB6401",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexcb6701_chan",
+      "code": "OTEXCB6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexnw6202_chan",
+      "code": "OTEXNW6202",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b10",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comocu9701_chum",
+      "code": "COMOCU9701",
+      "name": "Monitor \"AOC\" 23.8\"",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptcu6501_chum",
+      "code": "COPTCU6501",
+      "name": "HP LASER (ALL-in-one)",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptcu6901_chum",
+      "code": "COPTCU6901",
+      "name": "Printer Brother DCP-1510",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupcu6801_chum",
+      "code": "COUPCU6801",
+      "name": "เครื่องสำรองไฟ\"APC\"650VA/360W",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_fftvcu6801_chum",
+      "code": "FFTVCU6801",
+      "name": "TV Aconatic 32\"",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebsph5901_chum",
+      "code": "OEBSPH5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecoho5504_chum",
+      "code": "OECOHO5504",
+      "name": "Case PC Lenovo",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcu6201_chum",
+      "code": "OECRCU6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcu6801_chum",
+      "code": "OECRCU6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexcu6201_chum",
+      "code": "OTEXCU6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexcu6701_chum",
+      "code": "OTEXCU6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b5",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocout6201_ut",
+      "code": "COCOUT6201",
+      "name": "PC \"DELL\" Optiplex 3020 SF",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocout6202_ut",
+      "code": "COCOUT6202",
+      "name": "Monitor \"DELL\" 20 นิ้ว",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comout6801_ut",
+      "code": "COMOUT6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptut6701_ut",
+      "code": "COPTUT6701",
+      "name": "Printer Brother DCP-1610w",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_couput6201_ut",
+      "code": "COUPUT6201",
+      "name": "UPS \"APC\" BACK 650 VA",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebsse5901_ut",
+      "code": "OEBSSE5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkg6201_ut",
+      "code": "OECRKG6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrut6801_ut",
+      "code": "OECRUT6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrut6802_ut",
+      "code": "OECRUT6802",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oeotsl5702_ut",
+      "code": "OEOTSL5702",
+      "name": "MONITOR ARM CART",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oeteut6501_ut",
+      "code": "OETEUT6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b6",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvut5501_ut",
+      "code": "OETVUT5501",
+      "name": "จ่ายค่าTV LG LCD 32 นิ้ว",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexut5913_ut",
+      "code": "OTEXUT5913",
+      "name": "โทรศัพท์ Panasonic",
+      "branchId": "b6",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexut6201_ut",
+      "code": "OTEXUT6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b6",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cococn6201_chai",
+      "code": "COCOCN6201",
+      "name": "PC \"DELL\" Optiplex 3020 SF",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocout6203_chai",
+      "code": "COCOUT6203",
+      "name": "PC \"Dell\" All-in-one Inspiron3280",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comocn6701_chai",
+      "code": "COMOCN6701",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptcn6601_chai",
+      "code": "COPTCN6601",
+      "name": "Printer Brother DCP-1510",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupcn6801_chai",
+      "code": "COUPCN6801",
+      "name": "เครื่องสำรองไฟ \"APC\"500AV Black",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcn6201_chai",
+      "code": "OECRCN6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcn6403_chai",
+      "code": "OECRCN6403",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcn6404_chai",
+      "code": "OECRCN6404",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcn6405_chai",
+      "code": "OECRCN6405",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcn6501_chai",
+      "code": "OECRCN6501",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcn6802_chai",
+      "code": "OECRCN6802",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrcn6803_chai",
+      "code": "OECRCN6803",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetecn6501_chai",
+      "code": "OETECN6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b7",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvcn6001_chai",
+      "code": "OETVCN6001",
+      "name": "ทีวี TCL LED 32TCL #32D2910",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexcn5907_chai",
+      "code": "OTEXCN5907",
+      "name": "โทรศัพท์ PANASONIC",
+      "branchId": "b7",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexcn6202_chai",
+      "code": "OTEXCN6202",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexcn6701_chai",
+      "code": "OTEXCN6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b7",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocopj6201_phi",
+      "code": "COCOPJ6201",
+      "name": "PC \"DELL\" Optiplex 3020 SF",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comopj6801_phi",
+      "code": "COMOPJ6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptpj6801_phi",
+      "code": "COPTPJ6801",
+      "name": "Printer Brother DCP-1510",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_couppj6601_phi",
+      "code": "COUPPJ6601",
+      "name": "UPS \"APC\" 500VA.300W.",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebspj6701_phi",
+      "code": "OEBSPJ6701",
+      "name": "เครื่องอ่านบาร์โค้ด \"Honeywell\"",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpj6201_phi",
+      "code": "OECRPJ6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpj6202_phi",
+      "code": "OECRPJ6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpj6801_phi",
+      "code": "OECRPJ6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetepj6501_phi",
+      "code": "OETEPJ6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b8",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvpn5401_phi",
+      "code": "OETVPN5401",
+      "name": "TV Sumsung LCD รุ่นLA-32C530-ศูนย์",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpj5905_phi",
+      "code": "OTEXPJ5905",
+      "name": "โทรศัพท์ PANASONIC",
+      "branchId": "b8",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpj6202_phi",
+      "code": "OTEXPJ6202",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpj6701_phi",
+      "code": "OTEXPJ6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b8",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocopn6201_phi",
+      "code": "COCOPN6201",
+      "name": "PC \"Dell\" All-in-one Inspiron3280",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocopn6501_phi",
+      "code": "COCOPN6501",
+      "name": "Computer PC Dell Optiplex9020",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comopn6801_phi",
+      "code": "COMOPN6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptcm6101_phi",
+      "code": "COPTCM6101",
+      "name": "Printer Brother DCP-1510",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptph6101_phi",
+      "code": "COPTPH6101",
+      "name": "BROTHER PRINTER DCP-1510",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_couppn6201_phi",
+      "code": "COUPPN6201",
+      "name": "UPS \"APC\" BACK 650 VA",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_couppn6801_phi",
+      "code": "COUPPN6801",
+      "name": "เครื่องสำรองไฟ \"APC\"500AV Black",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebscm5901_phi",
+      "code": "OEBSCM5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebspn6701_phi",
+      "code": "OEBSPN6701",
+      "name": "เครื่องอ่านบาร์โค้ด \"Honeywell\"",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkg6202_phi",
+      "code": "OECRKG6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrph6201_phi",
+      "code": "OECRPH6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpn6201_phi",
+      "code": "OECRPN6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpn6202_phi",
+      "code": "OECRPN6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpn6301_phi",
+      "code": "OECRPN6301",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-DS2CD2021G1-IDW1",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpn6801_phi",
+      "code": "OECRPN6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oeotur5702_phi",
+      "code": "OEOTUR5702",
+      "name": "MONITOR ARM CART",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetepn6501_phi",
+      "code": "OETEPN6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b16",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvpn5601_phi",
+      "code": "OETVPN5601",
+      "name": "TV LED PANASONIC+ขาแขวน",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexcm6402_phi",
+      "code": "OTEXCM6402",
+      "name": "SAMSUNG Galaxy A02s",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpn5909_phi",
+      "code": "OTEXPN5909",
+      "name": "โทรศัพท์ Panasonic",
+      "branchId": "b16",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpn6203_phi",
+      "code": "OTEXPN6203",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpn6401_phi",
+      "code": "OTEXPN6401",
+      "name": "SAMSUNG Galaxy A02s",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpn6701_phi",
+      "code": "OTEXPN6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b16",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocoun6801_udo",
+      "code": "COCOUN6801",
+      "name": "Computer PC Dell Optiplex3070",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comoun6701_udo",
+      "code": "COMOUN6701",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptun6001_udo",
+      "code": "COPTUN6001",
+      "name": "Print Fuji Xerox M115w",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cortud6001_udo",
+      "code": "CORTUD6001",
+      "name": "Router Wifi 3BB",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupun5901_udo",
+      "code": "COUPUN5901",
+      "name": "UPS Syndrome S5",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebsun5901_udo",
+      "code": "OEBSUN5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrun6201_udo",
+      "code": "OECRUN6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrun6202_udo",
+      "code": "OECRUN6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrun6801_udo",
+      "code": "OECRUN6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvsn5501_udo",
+      "code": "OETVSN5501",
+      "name": "ทีวีLG\"LCD\"",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexun5911_udo",
+      "code": "OTEXUN5911",
+      "name": "โทรศัพท์ PANASONIC รุ่น KX-72371",
+      "branchId": "b15",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexun5921_udo_4",
+      "code": "OTEXUN5921",
+      "name": "เก้าอี้พลาสติกสีเขียวพนักพิงเขียว",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexun5921_udo_5",
+      "code": "OTEXUN5921",
+      "name": "เก้าอี้พลาสติกสีเขียวพนักพิงเขียว",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexun6202_udo",
+      "code": "OTEXUN6202",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexun6401_udo",
+      "code": "OTEXUN6401",
+      "name": "SAMSUNG Galaxy A02s",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexun6701_udo",
+      "code": "OTEXUN6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b15",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocoat6201_ang",
+      "code": "COCOAT6201",
+      "name": "PC \"DELL\" Optiplex 3020 SF",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comoho6709_ang",
+      "code": "COMOHO6709",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptat6301_ang",
+      "code": "COPTAT6301",
+      "name": "BROTHER PRINTER DCP-1610W",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupho6204_ang",
+      "code": "COUPHO6204",
+      "name": "UPS \"APC\" Back",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebssp5901_ang",
+      "code": "OEBSSP5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrat6802_ang",
+      "code": "OECRAT6802",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrat6803_ang",
+      "code": "OECRAT6803",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpk6801_ang",
+      "code": "OECRPK6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oeteat6501_ang",
+      "code": "OETEAT6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b9",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvat5801_ang",
+      "code": "OETVAT5801",
+      "name": "ทีวี D-LED 32\"Panasonic",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexat6202_ang",
+      "code": "OTEXAT6202",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexat6701_ang",
+      "code": "OTEXAT6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b9",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cococn6202_sup",
+      "code": "COCOCN6202",
+      "name": "Monitor \"DELL\" 20 นิ้ว",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocosp6801_sup",
+      "code": "COCOSP6801",
+      "name": "Computer PC Dell Optiplex3070",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocosp6802_sup",
+      "code": "COCOSP6802",
+      "name": "Computer PC Dell Optiplex 3060",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comosp6701_sup",
+      "code": "COMOSP6701",
+      "name": "Monitor \"AOC\" 23.8\"",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptkg6001_sup",
+      "code": "COPTKG6001",
+      "name": "Print Fuji Xerox M115w",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptsp6001_sup",
+      "code": "COPTSP6001",
+      "name": "Print Fuji Xerox M115w",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupsp5901_sup",
+      "code": "COUPSP5901",
+      "name": "UPS Syndrome S5",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupsp6201_sup",
+      "code": "COUPSP6201",
+      "name": "UPS \"APC\" BACK 650 VA",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebssl5901_sup",
+      "code": "OEBSSL5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebssp6701_sup",
+      "code": "OEBSSP6701",
+      "name": "เครื่องอ่านบาร์โค้ด \"Honeywell\"",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrsp6201_sup",
+      "code": "OECRSP6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrsp6202_sup",
+      "code": "OECRSP6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrsp6801_sup",
+      "code": "OECRSP6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oeresp4901_sup",
+      "code": "OERESP4901",
+      "name": "ตู้เย็นPANASONIC6.3คิว",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetesp6501_sup",
+      "code": "OETESP6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b11",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvph5601_sup",
+      "code": "OETVPH5601",
+      "name": "TV LED PANASONIC+ขาแขวน",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexsp6201_sup",
+      "code": "OTEXSP6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexsp6702_sup",
+      "code": "OTEXSP6702",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b11",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocokr6201_kor",
+      "code": "COCOKR6201",
+      "name": "PC \"DELL\" Optiplex 3020 SF",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocokr6202_kor",
+      "code": "COCOKR6202",
+      "name": "Monitor \"DELL\" 20 นิ้ว",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comokr6801_kor",
+      "code": "COMOKR6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptkr6801_kor",
+      "code": "COPTKR6801",
+      "name": "BROTHER PRINTER DCP-1510",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupkr6601_kor",
+      "code": "COUPKR6601",
+      "name": "UPS \"APC\" 500VA.300W.",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecoot5206_kor",
+      "code": "OECOOT5206",
+      "name": "PROJECTOR EPSON",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrho6303_kor",
+      "code": "OECRHO6303",
+      "name": "กล้องวงจรปิด(ใหม่)-สนญ",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkr6201_kor",
+      "code": "OECRKR6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrkr6801_kor",
+      "code": "OECRKR6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrny6201_kor",
+      "code": "OECRNY6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvkr5501_kor",
+      "code": "OETVKR5501",
+      "name": "TV LCD LG รุ่น32LK+ขาแขวนรุ่นMTT28",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexcl6201_kor",
+      "code": "OTEXCL6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexkr5915_kor",
+      "code": "OTEXKR5915",
+      "name": "โทรศัพท์ PANASONIC",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexkr6701_kor",
+      "code": "OTEXKR6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b14",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocopu6801_phe",
+      "code": "COCOPU6801",
+      "name": "Computer PC Dell Optiplex3070",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comopu6701_phe",
+      "code": "COMOPU6701",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptpu6101_phe",
+      "code": "COPTPU6101",
+      "name": "Printer Brother DCP-1510",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebskr5901_phe",
+      "code": "OEBSKR5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrnk6201_phe",
+      "code": "OECRNK6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpu6801_phe",
+      "code": "OECRPU6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetepu6501_phe",
+      "code": "OETEPU6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b17",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvpu5501_phe",
+      "code": "OETVPU5501",
+      "name": "ทีวีLG\"LCD\"รุ่น32LK330",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oeupho5503_phe",
+      "code": "OEUPHO5503",
+      "name": "UPS\"APC\" 500VA Back-K.วิรักษ์",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpu5902_phe",
+      "code": "OTEXPU5902",
+      "name": "โทรศัพท์ Panasonic",
+      "branchId": "b17",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpu6201_phe",
+      "code": "OTEXPU6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpu6701_phe",
+      "code": "OTEXPU6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b17",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocour6601_ubo",
+      "code": "COCOUR6601",
+      "name": "Computer \"HP\" i3 gen8",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comour6801_ubo",
+      "code": "COMOUR6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptur6701_ubo",
+      "code": "COPTUR6701",
+      "name": "Printer Brother DCP-1610w",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupur5901_ubo",
+      "code": "COUPUR5901",
+      "name": "UPS Syndrome S5",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebsur5901_ubo",
+      "code": "OEBSUR5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrur6201_ubo",
+      "code": "OECRUR6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrur6202_ubo",
+      "code": "OECRUR6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrur6701_ubo",
+      "code": "OECRUR6701",
+      "name": "กล้องวงจรปิด (ใหม่)",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrur6702_ubo",
+      "code": "OECRUR6702",
+      "name": "กล้องวงจรปิด (ใหม่)",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oeraho5505_ubo",
+      "code": "OERAHO5505",
+      "name": "เครื่อง Prowermixer Actor 250",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oeteur6501_ubo",
+      "code": "OETEUR6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b12",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetvur5701_ubo",
+      "code": "OETVUR5701",
+      "name": "ทีวีLED PANASONIC32นิ้ว",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexsg6201_ubo",
+      "code": "OTEXSG6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexur5908_ubo",
+      "code": "OTEXUR5908",
+      "name": "โทรศัพท์ Panasonic",
+      "branchId": "b12",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexur6701_ubo",
+      "code": "OTEXUR6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b12",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocosr6801_ssk",
+      "code": "COCOSR6801",
+      "name": "Computer PC Dell Optiplex 3060",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comosr6801_ssk",
+      "code": "COMOSR6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptsr6401_ssk",
+      "code": "COPTSR6401",
+      "name": "Printer Laser Brother All-in-one",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coupsr6201_ssk",
+      "code": "COUPSR6201",
+      "name": "UPS \"APC\" BACK 650 VA",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_fftvsr6101_ssk",
+      "code": "FFTVSR6101",
+      "name": "TV LCD 32\" HISNSE",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebssr6701_ssk",
+      "code": "OEBSSR6701",
+      "name": "เครื่องอ่านบาร์โค้ด \"Honeywell\"",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecoot5505_ssk",
+      "code": "OECOOT5505",
+      "name": "เครื่องProjector Epson",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrsr6201_ssk",
+      "code": "OECRSR6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrsr6202_ssk",
+      "code": "OECRSR6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrsr6801_ssk",
+      "code": "OECRSR6801",
+      "name": "กล้องวงจรปิด(ใหม่)",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetesr6501_ssk",
+      "code": "OETESR6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b13",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexny6201_ssk",
+      "code": "OTEXNY6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexsr5910_ssk",
+      "code": "OTEXSR5910",
+      "name": "โทรศัพท์ Panasonic KX-T2371",
+      "branchId": "b13",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexsr6701_ssk",
+      "code": "OTEXSR6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b13",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocopk6201_bt",
+      "code": "COCOPK6201",
+      "name": "PC \"DELL\" Optiplex 3020 SF",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_cocopk6202_bt",
+      "code": "COCOPK6202",
+      "name": "Monitor \"DELL\" 20 นิ้ว",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_comopk6801_bt",
+      "code": "COMOPK6801",
+      "name": "Monitor \"AOC\" 24\"",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_coptpk6801_bt",
+      "code": "COPTPK6801",
+      "name": "Printer Brother DCP-1510",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oebspk5901_bt",
+      "code": "OEBSPK5901",
+      "name": "เครื่องอ่านบาร์โค้ด",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrnk6202_bt",
+      "code": "OECRNK6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpk6201_bt",
+      "code": "OECRPK6201",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oecrpk6202_bt",
+      "code": "OECRPK6202",
+      "name": "กล้องวงจรปิด(ใหม่)HVS-2CV2Q01EFD-IW",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_oetepk6501_bt",
+      "code": "OETEPK6501",
+      "name": "โทรศัพท์ IP PHONE",
+      "branchId": "b18",
+      "category": "IP phone (โทรเครื่องดำ)",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexkr6201_bt",
+      "code": "OTEXKR6201",
+      "name": "Android Box Tx3 Mini",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    },
+    {
+      "id": "ast_otexpk6701_bt",
+      "code": "OTEXPK6701",
+      "name": "SAMSUNG Galaxy A15",
+      "branchId": "b18",
+      "category": "อุปกรณ์ IT",
+      "status": "Active"
+    }
+  ],
+  "tickets": [],
+  "notificationLogs": [],
+  "notificationConfig": {
+    "emailEnabled": false,
+    "emailRecipient": "creator.unilife@gmail.com",
+    "lineNotifyEnabled": true,
+    "lineNotifyToken": "lBgNMx8yMc8A4to5F7JbLkQyLYEVmTdLd4wWhMf55yzylDQChLskRhCo5z0Iz7SOBj5CeKU+AKEM2uGJ3aybVMdgfs0epWmiKr2E003vD3UJnrELeclXvkyF1mbjfDak4Bj3PC/sqUGJaPOCu4p10wdB04t89/1O/w1cDnyilFU=",
+    "lineTargetId": ""
+  }
+}
